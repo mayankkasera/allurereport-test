@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.RealApiDemo" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>

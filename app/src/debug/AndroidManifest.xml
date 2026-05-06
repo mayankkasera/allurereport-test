@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Debug-only manifest overlay.
+
+    AGP manifest merger isse main `src/main/AndroidManifest.xml` ke saath SIRF
+    `debug` build me merge karega. Yahan hum:
+      1. networkSecurityConfig attach karte hain (Proxyman ka user CA trust ho)
+      2. usesCleartextTraffic=true rakhte hain (http fallback ke liye)
+
+    Release build pe ye file apply NAHI hoti — production secure rehta hai.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:usesCleartextTraffic="true" />
+</manifest>
